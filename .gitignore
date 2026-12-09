@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+_tmp/
+output/
+cookies.txt
+.DS_Store
+Thumbs.db
